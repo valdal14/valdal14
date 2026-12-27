@@ -72,4 +72,4 @@ A look back at earlier architecture and product engineering work built for enter
 
 ### Oracle Commerce Cloud - Ferrari Headless Integration System (2017)
 
-[![Watch the video](https://github.com/valdal14/valdal14/blob/main/cauldron.png?raw=true)](https://www.youtube.com/watch?v=jgqwXC_jExY)
+[![Watch the video](https://github.com/valdal14/valdal14/blob/main/ferraridemo.png?raw=true)](https://www.youtube.com/watch?v=jgqwXC_jExY)
