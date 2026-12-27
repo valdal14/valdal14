@@ -1,6 +1,6 @@
 # Hello World! 👋🏻
 
-I'm **Valerio D'Alessio** — you can call me `val()`.
+I'm **Valerio D'Alessio** but you can call me `val()`.
 
 **Staff Software Engineer & Technical Architect** designing resilient enterprise data pipelines, streaming integrations, and low-level systems.
 
